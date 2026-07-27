@@ -1,0 +1,26 @@
+{
+  "sample_predictions": [
+    {
+      "prediction": "Churn",
+      "churn_probability": 0.8776,
+      "risk_band": "High",
+      "top_factors": [
+        "Contract is 'Month-to-month'",
+        "InternetService is 'Fiber optic'",
+        "tenure <= 13.50",
+        "TotalCharges > 120.00",
+        "MonthlyCharges > 78.20"
+      ]
+    },
+    {
+      "prediction": "No Churn",
+      "churn_probability": 0.0635,
+      "risk_band": "Low",
+      "top_factors": [
+        "Contract is NOT 'Month-to-month'",
+        "MonthlyCharges <= 93.67",
+        "OnlineSecurity is NOT 'No'"
+      ]
+    }
+  ]
+}

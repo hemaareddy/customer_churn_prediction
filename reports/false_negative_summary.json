@@ -1,0 +1,9 @@
+{
+  "count": 78,
+  "avg_tenure_false_negatives": 33.5,
+  "avg_tenure_overall": 31.9,
+  "avg_monthly_charges_false_negatives": 70.48,
+  "avg_monthly_charges_overall": 64.09,
+  "most_common_contract": "One year",
+  "avg_churn_probability": 0.296
+}

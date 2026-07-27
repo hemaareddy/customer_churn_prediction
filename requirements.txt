@@ -1,0 +1,15 @@
+# Core pipeline, app, and reporting dependencies (src/, app/, main.py).
+# PDF export (app/reporting.py) uses matplotlib's built-in PdfPages backend,
+# so no separate PDF library is required.
+pandas==3.0.5
+numpy==2.5.1
+scikit-learn==1.9.0
+matplotlib==3.11.1
+seaborn==0.13.2
+joblib==1.5.3
+streamlit==1.60.0
+
+# Notebook-only dependencies, needed to run/execute notebooks/churn_analysis.ipynb.
+jupyter==1.1.1
+nbconvert==7.17.1
+ipykernel==7.3.0
