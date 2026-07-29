@@ -6,4 +6,7 @@ __pycache__/
 .ruff_cache/
 *.egg-info/
 .streamlit/
-models/random_forest.joblib
+models/
+notebooks/
+reports/
+data/processed/
